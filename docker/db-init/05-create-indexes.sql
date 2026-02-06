@@ -1,0 +1,9 @@
+DO $$ 
+BEGIN
+    RAISE INFO '>>>>>LOG - CREATE INDEXES';
+
+    RAISE INFO '>>>>>LOG - END CREATE INDEXES';
+END $$;
+
+
+

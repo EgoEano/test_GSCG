@@ -1,0 +1,7 @@
+DO $$ 
+BEGIN
+    RAISE INFO '>>>>>LOG - CREATE SCHEMA';
+    CREATE SCHEMA common;
+    CREATE SCHEMA super;
+    RAISE INFO '>>>>>LOG - END CREATE SCHEMA';
+END $$;
